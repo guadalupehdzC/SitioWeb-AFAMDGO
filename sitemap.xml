@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://afamdgo.com/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://afamdgo.com/eventos/index.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://afamdgo.com/guadiana/index.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://afamdgo.com/bycsa/index.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://afamdgo.com/santino/index.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://afamdgo.com/romasa/index.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://afamdgo.com/alfa/index.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
